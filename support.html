@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Footprint</title>
+  <style>
+    :root {
+      --green: #2d7a4f;
+      --green-light: #e8f5ee;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #ffffff;
+      --max: 720px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    header {
+      background: var(--green);
+      padding: 20px 24px;
+    }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+    header a span { opacity: 0.7; font-weight: 400; font-size: 14px; margin-left: 8px; }
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .hero {
+      background: var(--green-light);
+      border-left: 4px solid var(--green);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    .hero p { color: var(--muted); font-size: 15px; margin-top: 6px; }
+    h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; color: var(--green); }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 14px; color: #374151; }
+    ul, ol { padding-left: 22px; margin-bottom: 14px; color: #374151; }
+    li { margin-bottom: 8px; }
+    a { color: var(--green); text-decoration: underline; }
+    strong { color: var(--text); }
+
+    /* Contact card */
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--green-light);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 32px 0;
+      text-decoration: none;
+    }
+    .contact-card .icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+    .contact-card .label { font-size: 13px; color: var(--muted); }
+    .contact-card .value { font-size: 16px; font-weight: 600; color: var(--green); }
+
+    /* FAQ accordion */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    summary {
+      padding: 16px 18px;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--green);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    details[open] summary::after { content: "−"; }
+    details[open] summary {
+      border-bottom: 1px solid var(--border);
+      background: var(--green-light);
+    }
+    .faq-body {
+      padding: 16px 18px;
+      font-size: 15px;
+      color: #374151;
+    }
+    .faq-body p { margin-bottom: 8px; }
+    .faq-body p:last-child { margin-bottom: 0; }
+    .faq-body ul { margin-bottom: 8px; }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 24px;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html">🌱 Footprint <span>by Jacob Dudley</span></a>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>Support</h1>
+    <p>We're here to help you track your impact and make a difference.</p>
+  </div>
+
+  <p>Have a question or running into an issue? Start with the FAQ below, then reach out to us directly if you need more help.</p>
+
+  <a class="contact-card" href="mailto:support@getfootprint.app">
+    <span class="icon">✉️</span>
+    <div>
+      <div class="label">Email support</div>
+      <div class="value">support@getfootprint.app</div>
+    </div>
+  </a>
+
+  <p style="font-size:14px; color: var(--muted);">We typically respond within 1–2 business days.</p>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>How does Footprint calculate my CO₂e emissions?</summary>
+    <div class="faq-body">
+      <p>Footprint uses a curated library of emissions factors sourced from peer-reviewed research and industry standards (e.g., IPCC, EPA, EcoInvent). Each activity or purchase is assigned a CO₂ equivalent (CO₂e) value based on its category, quantity, and relevant attributes like geography or material type.</p>
+      <p>For example, logging a beef purchase uses a factor that accounts for land use, feed, and methane emissions per kilogram of beef produced. Factors are versioned and audited so your data remains consistent over time.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I log a footprint entry?</summary>
+    <div class="faq-body">
+      <p>Tap the <strong>+ Add Footprint</strong> button from the home screen. You can:</p>
+      <ul>
+        <li>Take a photo of a receipt or product with your camera.</li>
+        <li>Import an existing image from your Photo Library.</li>
+        <li>Enter details manually using the form.</li>
+      </ul>
+      <p>The app will try to detect the category and fill in details automatically. Review and confirm the entry, then save it to your timeline.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I connect my bank account?</summary>
+    <div class="faq-body">
+      <p>Go to <strong>Settings → Linked Accounts</strong> and tap <strong>Connect Account</strong>. We use Plaid, a trusted financial data service, to securely link your bank or credit card. Your bank login credentials go directly to Plaid — Footprint never sees or stores them.</p>
+      <p>Once linked, new transactions will be automatically imported and classified. You can review and confirm each one before it's added to your footprint.</p>
+      <p>You can disconnect your account at any time from the same screen.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I make a donation to offset my footprint?</summary>
+    <div class="faq-body">
+      <p>Tap the <strong>Donate</strong> tab or tap a recommendation card on your dashboard. You'll see curated nonprofits matched to your top emission categories. Select a nonprofit, choose an amount, and complete checkout via Stripe — a secure, industry-standard payment processor.</p>
+      <p>A donation receipt will be emailed to the address on your account. Footprint does not store your payment card information.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Is my data private? Who can see it?</summary>
+    <div class="faq-body">
+      <p>Your data is private by default. Only you can see your entries, timeline, and connected accounts. We do not sell your data or use it for advertising.</p>
+      <p>We share limited data only with trusted service providers that help us operate the app (e.g., cloud hosting, payment processing). See our full <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I delete my account?</summary>
+    <div class="faq-body">
+      <p>Go to <strong>Settings → Account → Delete Account</strong>. Confirm the prompt, and your account, entries, photos, and linked data will be permanently deleted within 30 days.</p>
+      <p>This action cannot be undone. If you'd like help before deleting, email us first at <a href="mailto:support@getfootprint.app">support@getfootprint.app</a>.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>The app isn't working as expected — what should I do?</summary>
+    <div class="faq-body">
+      <p>Try these steps first:</p>
+      <ul>
+        <li>Force-quit the app and relaunch it.</li>
+        <li>Check that you're on the latest version (App Store → Updates).</li>
+        <li>Ensure you have a stable internet connection.</li>
+        <li>Restart your iPhone.</li>
+      </ul>
+      <p>If the issue persists, please email us at <a href="mailto:support@getfootprint.app">support@getfootprint.app</a> with a description of the problem, your iOS version, and Footprint app version. Screenshots or screen recordings are very helpful.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I turn off notifications?</summary>
+    <div class="faq-body">
+      <p>In the app, go to <strong>Settings → Notifications</strong> to control which notifications you receive and how often. You can also go to <strong>iOS Settings → Footprint → Notifications</strong> to manage all notification permissions at the system level.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What iOS version does Footprint require?</summary>
+    <div class="faq-body">
+      <p>Footprint requires iOS 16.0 or later on iPhone. We recommend keeping your device updated to the latest iOS version for the best experience.</p>
+    </div>
+  </details>
+
+  <h2>Still need help?</h2>
+  <p>Send us an email at <a href="mailto:support@getfootprint.app">support@getfootprint.app</a> and we'll get back to you as soon as possible. Please include your iOS version and Footprint app version to help us assist you faster.</p>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Footprint · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Footprint — Track Your Climate Impact</title>
+  <style>
+    :root { --green: #2d7a4f; --green-light: #e8f5ee; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--green);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+    }
+    h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; }
+    p { font-size: 18px; opacity: 0.85; max-width: 420px; line-height: 1.6; margin-bottom: 40px; }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .links a {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.15s;
+    }
+    .links a:hover { background: rgba(255,255,255,0.25); }
+    footer { position: fixed; bottom: 20px; font-size: 13px; opacity: 0.5; }
+  </style>
+</head>
+<body>
+  <div>🌱</div>
+  <h1>Footprint</h1>
+  <p>Point your camera or connect your bank — we'll show where your footprint comes from, then help you do something about it.</p>
+  <div class="links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+  </div>
+  <footer>&copy; 2026 Footprint by Jacob Dudley</footer>
+</body>
+</html>
